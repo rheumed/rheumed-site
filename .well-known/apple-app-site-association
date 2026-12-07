@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "XQR4CZ8FM8.com.galiya.rheumed"
+        ],
+        "components": [
+          {
+            "/": "/library/*",
+            "comment": "Library articles"
+          }
+        ]
+      }
+    ]
+  }
+}
