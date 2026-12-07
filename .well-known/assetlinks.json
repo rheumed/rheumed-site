@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.galiyaio.rheumed",
+      "sha256_cert_fingerprints": [
+        "D5:66:C2:78:C1:EE:90:18:FF:FC:3B:1A:42:0E:FF:34:D6:98:1F:F8:9E:B7:5E:67:CC:B9:B9:A3:E2:6C:BC:AC",
+        "49:82:91:E1:BB:08:CA:90:FA:B6:31:84:94:E4:96:66:37:73:3C:83:7B:61:83:F0:69:48:7D:FE:7E:F0:63:AE"
+      ]
+    }
+  }
+]
